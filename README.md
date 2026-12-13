@@ -1,4 +1,4 @@
-#🌍📺 INTRODUCING BALAITV – ENTERTAINMENT WITHOUT BORDERS! 🇮🇩
+🌍📺 INTRODUCING BALAITV – ENTERTAINMENT WITHOUT BORDERS! 🇮🇩
 
 Meet BalaiTV, a digital TV streaming application proudly made in Indonesia! 🇮🇩
 
@@ -16,7 +16,7 @@ Built with passion and innovation, BalaiTV aims to bring a convenient and enjoya
 We are proud to introduce BalaiTV to the global community. This is just the beginning of our journey!
 
 📥 Download BalaiTV:
-[INSERT DOWNLOAD LINK HERE]
+https://yourslife.github.io/BalaiTV-Official-Download/
 
 ❤️ Support an Indonesian-made application by sharing this post!
 
